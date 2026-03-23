@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/menu/bottom_nav_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_electronics"
+        android:icon="@drawable/ic_electronics"
+        android:title="Eletrônicos" />
+
+    <item
+        android:id="@+id/nav_clothes"
+        android:icon="@drawable/ic_clothes"
+        android:title="Roupas" />
+
+    <item
+        android:id="@+id/nav_books"
+        android:icon="@drawable/ic_books"
+        android:title="Livros" />
+
+    <item
+        android:id="@+id/nav_sports"
+        android:icon="@drawable/ic_sports"
+        android:title="Esportes" />
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Casa" />
+
+</menu>
